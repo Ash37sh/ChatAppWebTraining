@@ -15,8 +15,8 @@ body {
 }
 
 h2 {
-  background: #4CAF50;
-  color: white;
+  background: #f0f337;
+  color: black;
   margin: 0;
   padding: 10px;
   text-align: center;
@@ -42,11 +42,11 @@ h2 {
 button {
   padding: 10px;
   border: none;
-  background: #4CAF50;
+  background: #f3f028;
   color: white;
   cursor: pointer;
 }
 
 button:hover {
-  background: #45a049;
+  background: #a9ac17;
 }
